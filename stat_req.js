@@ -3,6 +3,10 @@ aemeath_req: [
 { from: 0, to: 1, items: { 'Shell Credits': 50000, 'Polywing Polarizer': 3, 'HF Exoswarm Core': 3 } },
 { from: 1, to: 2, items: { 'Shell Credits': 100000, 'Layered Wing Polarizer': 3, 'FF Exoswarm Core': 3, "Gold in Memory": 1 } }
 ],
+anna_req: [
+{ from: 0, to: 1, items: { 'Shell Credits': 50000, 'Shower-Etched Stone': 3, 'HF Warborn Core': 3 } },
+{ from: 1, to: 2, items: { 'Shell Credits': 100000, 'Storm-Etched Stone': 3, 'FF Warborn Core': 3, "To Tomorrow": 1 } }
+],
 augusta_req: [
 { from: 0, to: 1, items: { 'Shell Credits': 50000, 'Waveworn Residue 235': 3, 'HF Tidal Residuum': 3 } },
 { from: 1, to: 2, items: { 'Shell Credits': 100000, 'Waveworn Residue 239': 3, 'FF Tidal Residuum': 3, "When Irises Bloom": 1 } }
@@ -90,6 +94,10 @@ jiyan_req: [
 lingyang_req: [
 { from: 0, to: 1, items: { 'Shell Credits': 50000, 'Cadence Leaf': 3, 'HF Whisperin Core': 3 } },
 { from: 1, to: 2, items: { 'Shell Credits': 100000, 'Cadence Blossom': 3, 'FF Whisperin Core': 3, "Unending Destruction": 1 } }
+],
+lucielle_req: [
+{ from: 0, to: 1, items: { 'Shell Credits': 50000, 'Remnant Shell': 3, 'HF Storm Core': 3 } },
+{ from: 1, to: 2, items: { 'Shell Credits': 100000, 'Reverb Shell': 3, 'FF Storm Core': 3, "To Tomorrow": 1 } }
 ],
 lucilla_req: [
 { from: 0, to: 1, items: { 'Shell Credits': 50000, 'Solidified String': 3, 'HF Mech Core': 3 } },

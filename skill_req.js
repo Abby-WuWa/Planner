@@ -10,6 +10,17 @@ aemeath_req: [
 { from: 8, to: 9, items: { 'Shell Credits': 70000, 'Layered Wing Polarizer': 3, 'FF Exoswarm Core': 3, "Gold in Memory": 1 } },
 { from: 9, to: 10, items: { 'Shell Credits': 100000, 'Layered Wing Polarizer': 6, 'FF Exoswarm Core': 4, "Gold in Memory": 1 } }
 ],
+anna_req: [
+{ from: 1, to: 2, items: { 'Shell Credits': 1500, 'Rain-Etched Stone': 2, 'LF Warborn Core': 2 } },
+{ from: 2, to: 3, items: { 'Shell Credits': 2000, 'Rain-Etched Stone': 3, 'LF Warborn Core': 3 } },
+{ from: 3, to: 4, items: { 'Shell Credits': 4500, 'Drizzle-Etched Stone': 2, 'MF Warborn Core': 2 } },
+{ from: 4, to: 5, items: { 'Shell Credits': 6000, 'Drizzle-Etched Stone': 3, 'MF Warborn Core': 3 } },
+{ from: 5, to: 6, items: { 'Shell Credits': 16000, 'Shower-Etched Stone': 3, 'HF Warborn Core': 2 } },
+{ from: 6, to: 7, items: { 'Shell Credits': 30000, 'Shower-Etched Stone': 5, 'HF Warborn Core': 3, "To Tomorrow": 1 } },
+{ from: 7, to: 8, items: { 'Shell Credits': 50000, 'Storm-Etched Stone': 2, 'FF Warborn Core': 2, "To Tomorrow": 1 } },
+{ from: 8, to: 9, items: { 'Shell Credits': 70000, 'Storm-Etched Stone': 3, 'FF Warborn Core': 3, "To Tomorrow": 1 } },
+{ from: 9, to: 10, items: { 'Shell Credits': 100000, 'Storm-Etched Stone': 6, 'FF Warborn Core': 4, "To Tomorrow": 1 } }
+],
 augusta_req: [
 { from: 1, to: 2, items: { 'Shell Credits': 1500, 'Waveworn Residue 210': 2, 'LF Tidal Residuum': 2 } },
 { from: 2, to: 3, items: { 'Shell Credits': 2000, 'Waveworn Residue 210': 3, 'LF Tidal Residuum': 3 } },
@@ -251,6 +262,17 @@ lingyang_req: [
 { from: 7, to: 8, items: { 'Shell Credits': 50000, 'Cadence Blossom': 2, 'FF Whisperin Core': 2, "Unending Destruction": 1 } },
 { from: 8, to: 9, items: { 'Shell Credits': 70000, 'Cadence Blossom': 3, 'FF Whisperin Core': 3, "Unending Destruction": 1 } },
 { from: 9, to: 10,items: { 'Shell Credits': 100000, 'Cadence Blossom': 6, 'FF Whisperin Core': 4, "Unending Destruction": 1 } },
+],
+lucielle_req: [
+{ from: 1, to: 2, items: { 'Shell Credits': 1500, 'Fractured Shell': 2, 'LF Storm Core': 2 } },
+{ from: 2, to: 3, items: { 'Shell Credits': 2000, 'Fractured Shell': 3, 'LF Storm Core': 3 } },
+{ from: 3, to: 4, items: { 'Shell Credits': 4500, 'Aftertune Shell': 2, 'MF Storm Core': 2 } },
+{ from: 4, to: 5, items: { 'Shell Credits': 6000, 'Aftertune Shell': 3, 'MF Storm Core': 3 } },
+{ from: 5, to: 6, items: { 'Shell Credits': 16000, 'Remnant Shell': 3, 'HF Storm Core': 2 } },
+{ from: 6, to: 7, items: { 'Shell Credits': 30000, 'Remnant Shell': 5, 'HF Storm Core': 3, "To Tomorrow": 1 } },
+{ from: 7, to: 8, items: { 'Shell Credits': 50000, 'Reverb Shell': 2, 'FF Storm Core': 2, "To Tomorrow": 1 } },
+{ from: 8, to: 9, items: { 'Shell Credits': 70000, 'Reverb Shell': 3, 'FF Storm Core': 3, "To Tomorrow": 1 } },
+{ from: 9, to: 10, items: { 'Shell Credits': 100000, 'Reverb Shell': 6, 'FF Storm Core': 4, "To Tomorrow": 1 } }
 ],
 lucilla_req: [
 { from: 1, to: 2, items: { 'Shell Credits': 1500, 'Spliced String': 2, 'LF Mech Core': 2 } },

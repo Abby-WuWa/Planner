@@ -7,6 +7,14 @@ aemeath_req: [
 { min: '70*', max: '80', items: { 'Shell Credits' : 40000, "Our Choice": 12, "Moss Amber": 16, 'HF Exoswarm Core': 8 } },
 { min: '80*', max: '90', items: { 'Shell Credits' : 80000, "Our Choice": 16, "Moss Amber": 20, 'FF Exoswarm Core': 4 } }
 ],
+anna_req: [
+{ min: '20*', max: '40', items: { 'Shell Credits' : 5000, 'LF Warborn Core': 4 } },
+{ min: '40*', max: '50', items: { 'Shell Credits' : 10000, "Cagebreaker's Slough": 3, "Blood and Marrow": 4, 'MF Warborn Core': 4 } },
+{ min: '50*', max: '60', items: { 'Shell Credits' : 15000, "Cagebreaker's Slough": 6, "Blood and Marrow": 8, 'MF Warborn Core': 8 } },
+{ min: '60*', max: '70', items: { 'Shell Credits' : 20000, "Cagebreaker's Slough": 9, "Blood and Marrow": 12, 'HF Warborn Core': 4 } },
+{ min: '70*', max: '80', items: { 'Shell Credits' : 40000, "Cagebreaker's Slough": 12, "Blood and Marrow": 16, 'HF Warborn Core': 8 } },
+{ min: '80*', max: '90', items: { 'Shell Credits' : 80000, "Cagebreaker's Slough": 16, "Blood and Marrow": 20, 'FF Warborn Core': 4 } }
+],
 augusta_req: [
 { min: '20*', max: '40', items: { 'Shell Credits' : 5000, 'LF Tidal Residuum': 4 } },
 { min: '40*', max: '50', items: { 'Shell Credits' : 10000, 'Blighted Crown of Puppet King': 3, 'Luminous Calendula': 4, 'MF Tidal Residuum': 4 } },
@@ -174,6 +182,14 @@ lingyang_req: [
 { min: '60*', max: '70', items: { 'Shell Credits' : 20000, 'Sound-Keeping Tacet Core': 9, "Coriolus": 12, 'HF Whisperin Core': 4 } },
 { min: '70*', max: '80', items: { 'Shell Credits' : 40000, 'Sound-Keeping Tacet Core': 12, "Coriolus": 16, 'HF Whisperin Core': 8 } },
 { min: '80*', max: '90', items: { 'Shell Credits' : 80000, 'Sound-Keeping Tacet Core': 16, "Coriolus": 20, 'FF Whisperin Core': 4 } }
+],
+lucielle_req: [
+{ min: '20*', max: '40', items: { 'Shell Credits' : 5000, 'LF Storm Core': 4 } },
+{ min: '40*', max: '50', items: { 'Shell Credits' : 10000, "Silent Iron Heart": 3, "Lucky Gold": 4, 'MF Storm Core': 4 } },
+{ min: '50*', max: '60', items: { 'Shell Credits' : 15000, "Silent Iron Heart": 6, "Lucky Gold": 8, 'MF Storm Core': 8 } },
+{ min: '60*', max: '70', items: { 'Shell Credits' : 20000, "Silent Iron Heart": 9, "Lucky Gold": 12, 'HF Storm Core': 4 } },
+{ min: '70*', max: '80', items: { 'Shell Credits' : 40000, "Silent Iron Heart": 12, "Lucky Gold": 16, 'HF Storm Core': 8 } },
+{ min: '80*', max: '90', items: { 'Shell Credits' : 80000, "Silent Iron Heart": 16, "Lucky Gold": 20, 'FF Storm Core': 4 } }
 ],
 lucilla_req: [
 { min: '20*', max: '40', items: { 'Shell Credits' : 5000, 'LF Mech Core': 4 } },

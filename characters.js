@@ -6,6 +6,14 @@ const characters = [
     atrb: "fusion",
     wpn: "sword",
     jsid: "aemeath_req"
+  },
+  {
+    name: "Anna",
+    image: "ww_icons/char/anna_icon.webp",
+    rank: 1,
+    atrb: "fusion",
+    wpn: "rectifier",
+    jsid: "anna_req"
   },  
   {
     name: "Augusta",
@@ -238,6 +246,14 @@ const characters = [
     atrb: "glacio",
     wpn: "gauntlets",
     jsid: "lingyang_req"
+  },
+  {
+    name: "Lucielle",
+    image: "ww_icons/char/lucielle_icon.webp",
+    rank: 1,
+    atrb: "spectro",
+    wpn: "pistols",
+    jsid: "lucielle_req"
   },
   {
     name: "Lucilla",

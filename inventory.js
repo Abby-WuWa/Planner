@@ -53,6 +53,14 @@ const itemMetadata = {
 "MF Autopuppet Kernel": { title: "Autopuppet Kernel", group: "bj", category: "enemy", rank: 2, image: "ww_icons/skill_mat/mf_autopuppet_kernel.webp"},
 "HF Autopuppet Kernel": { title: "Autopuppet Kernel", group: "bj", category: "enemy", rank: 3, image: "ww_icons/skill_mat/hf_autopuppet_kernel.webp"},
 "FF Autopuppet Kernel": { title: "Autopuppet Kernel", group: "bj", category: "enemy", rank: 4, image: "ww_icons/skill_mat/ff_autopuppet_kernel.webp"},
+"LF Warborn Core": { title: "Warborn Core", group: "bk", category: "enemy", rank: 1, image: "ww_icons/skill_mat/lf_warborn_core.webp"},
+"MF Warborn Core": { title: "Warborn Core", group: "bk", category: "enemy", rank: 2, image: "ww_icons/skill_mat/mf_warborn_core.webp"},
+"HF Warborn Core": { title: "Warborn Core", group: "bk", category: "enemy", rank: 3, image: "ww_icons/skill_mat/hf_warborn_core.webp"},
+"FF Warborn Core": { title: "Warborn Core", group: "bk", category: "enemy", rank: 4, image: "ww_icons/skill_mat/ff_warborn_core.webp"},
+"LF Storm Core": { title: "Storm Core", group: "bl", category: "enemy", rank: 1, image: "ww_icons/skill_mat/lf_storm_core.webp"},
+"MF Storm Core": { title: "Storm Core", group: "bl", category: "enemy", rank: 2, image: "ww_icons/skill_mat/mf_storm_core.webp"},
+"HF Storm Core": { title: "Storm Core", group: "bl", category: "enemy", rank: 3, image: "ww_icons/skill_mat/hf_storm_core.webp"},
+"FF Storm Core": { title: "Storm Core", group: "bl", category: "enemy", rank: 4, image: "ww_icons/skill_mat/ff_storm_core.webp"},
 
 /*Weekly Material*/
 "TBC_weekly": { title: "TBC Weekly", group: "c", category: "weekly", rank: 3, image: "ww_icons/skill_mat/TBC_weekly.webp"},
@@ -67,6 +75,7 @@ const itemMetadata = {
 "We Who Question": { title: "We Who Question", group: "ci", category: "weekly", rank: 3, image: "ww_icons/skill_mat/we_who_question.webp"},
 "Skyward Glazed Heart": { title: "Skyward Glazed Heart", group: "cj", category: "weekly", rank: 3, image: "ww_icons/skill_mat/skyward_glazed_heart.webp"},
 "Remnant of the Wheel": { title: "Remnant of the Wheel", group: "ck", category: "weekly", rank: 3, image: "ww_icons/skill_mat/remnant_of_the_wheel.webp"},
+"To Tomorrow": { title: "To Tomorrow", group: "cl", category: "weekly", rank: 3, image: "ww_icons/skill_mat/to_tomorrow.webp"},
 
 /*Boss Material*/
 "TBC_boss": { title: "TBC Boss", group: "d", category: "boss", rank: 3, image: "ww_icons/res_mat/TBC_boss.webp"},
@@ -93,6 +102,8 @@ const itemMetadata = {
 "Nightmare Flashdrive": { title: "Nightmare Flashdrive", group: "du", category: "boss", rank: 3, image: "ww_icons/res_mat/nightmare_flashdrive.webp"},
 "Solidarity's Loneflame": { title: "Solidarity's Loneflame", group: "dv", category: "boss", rank: 3, image: "ww_icons/res_mat/solidaritys_loneflame.webp"},
 "Forged Empyrean's Sigh": { title: "Forged Empyrean's Sigh", group: "dw", category: "boss", rank: 3, image: "ww_icons/res_mat/forged_empyreans_sigh.webp"},
+"Cagebreaker's Slough": { title: "Cagebreaker's Slough", group: "dx", category: "boss", rank: 3, image: "ww_icons/res_mat/cagebreakers_slough.webp"},
+"Silent Iron Heart": { title: "Silent Iron Heart", group: "dy", category: "boss", rank: 3, image: "ww_icons/res_mat/silent_iron_heart.webp"},
 
 /*Domain Drops*/
 "TBC_domain": { title: "TBC Domain", group: "e", category: "domain", rank: 0, image: "ww_icons/skill_mat/TBC_domain.webp"},
@@ -136,6 +147,14 @@ const itemMetadata = {
 "MF Waveworn Shard": { title: "Waveworn Shard", group: "ej", category: "domain", rank: 2, image: "ww_icons/skill_mat/mf_waveworn_shard.webp"},
 "HF Waveworn Shard": { title: "Waveworn Shard", group: "ej", category: "domain", rank: 3, image: "ww_icons/skill_mat/hf_waveworn_shard.webp"},
 "FF Waveworn Shard": { title: "Waveworn Shard", group: "ej", category: "domain", rank: 4, image: "ww_icons/skill_mat/ff_waveworn_shard.webp"},
+"Rain-Etched Stone": { title: "Etched Stone", group: "ek", category: "domain", rank: 1, image: "ww_icons/skill_mat/rain-etched_tone.webp"},
+"Drizzle-Etched Stone": { title: "Etched Stone", group: "ek", category: "domain", rank: 2, image: "ww_icons/skill_mat/drizzle-etched_tone.webp"},
+"Shower-Etched Stone": { title: "Etched Stone", group: "ek", category: "domain", rank: 3, image: "ww_icons/skill_mat/shower-etched_tone.webp"},
+"Storm-Etched Stone": { title: "Etched Stone", group: "ek", category: "domain", rank: 4, image: "ww_icons/skill_mat/storm-etched_tone.webp"},
+"Fractured Shell": { title: "Shell", group: "el", category: "domain", rank: 1, image: "ww_icons/skill_mat/fractured_shell.webp"},
+"Aftertune Shell": { title: "Shell", group: "el", category: "domain", rank: 2, image: "ww_icons/skill_mat/aftertune_shell.webp"},
+"Remnant Shell": { title: "Shell", group: "el", category: "domain", rank: 3, image: "ww_icons/skill_mat/remnant_shell.webp"},
+"Reverb Shell": { title: "Shell", group: "el", category: "domain", rank: 4, image: "ww_icons/skill_mat/reverb_shell.webp"},
 
 /*Flowers*/
 "TBC_flower": { title: "TBC Flower", group: "fa", category: "flower", rank: 0, image: "ww_icons/asc_mat/TBC_flower.webp"},
