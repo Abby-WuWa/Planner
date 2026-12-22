@@ -194,4 +194,6 @@ const itemMetadata = {
 "Blade Blossom": { title: "Blade Blossom", group: "fbh", category: "flower", rank: 0, image: "ww_icons/asc_mat/blade_blossom.webp"},
 "Bloom of Hearkening": { title: "Bloom of Hearkening", group: "fbi", category: "flower", rank: 0, image: "ww_icons/asc_mat/bloom_of_hearkening.webp"},
 "Miasmic Branch": { title: "Miasmic Branch", group: "fbj", category: "flower", rank: 0, image: "ww_icons/asc_mat/miasmic_branch.webp"},
+"Blood and Marrow": { title: "Blood and Marrow", group: "fbk", category: "flower", rank: 0, image: "ww_icons/asc_mat/blood_and_marrow.webp"},
+"Lucky Gold": { title: "Lucky Gold", group: "fbl", category: "flower", rank: 0, image: "ww_icons/asc_mat/lucky_gold.webp"},
 };
